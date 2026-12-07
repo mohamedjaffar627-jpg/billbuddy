@@ -1,0 +1,6 @@
+{
+  "name": "BillBuddy",
+  "description": "Smart bill and subscription reminder dashboard to track recurring bills, renewals, due dates, and monthly expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
